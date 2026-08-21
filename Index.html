@@ -1,0 +1,1107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abhinandan Rai - 30 Page Profile</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+    overflow:hidden;
+}
+
+/* Header */
+header{
+    height:65px;
+    background:#111827;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 5%;
+}
+
+header h1{
+    color:#60a5fa;
+}
+
+header span{
+    color:#cbd5e1;
+}
+
+/* Presentation */
+.presentation{
+    width:92%;
+    max-width:1200px;
+    margin:25px auto;
+}
+
+.slide{
+    display:none;
+    height:calc(100vh - 150px);
+    min-height:550px;
+    padding:55px;
+    border-radius:20px;
+    background:#1e293b;
+    box-shadow:0 15px 40px rgba(0,0,0,.5);
+    overflow:auto;
+}
+
+.slide.active{
+    display:block;
+    animation:fade .4s ease;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateX(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+}
+
+/* Typography */
+.slide h2{
+    color:#60a5fa;
+    font-size:42px;
+    margin-bottom:30px;
+}
+
+.slide h3{
+    color:#93c5fd;
+    margin-bottom:12px;
+}
+
+.slide p{
+    color:#d1d5db;
+    font-size:19px;
+    line-height:1.7;
+}
+
+/* Cover */
+.cover{
+    height:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    flex-direction:column;
+}
+
+.avatar{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    background:#334155;
+    border:5px solid #60a5fa;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:70px;
+    margin-bottom:25px;
+}
+
+.cover h2{
+    font-size:55px;
+    margin-bottom:15px;
+}
+
+.cover p{
+    font-size:23px;
+}
+
+/* Cards */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:22px;
+}
+
+.card{
+    background:#334155;
+    padding:25px;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+/* Skills */
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.skill{
+    padding:14px 22px;
+    border-radius:30px;
+    background:#2563eb;
+}
+
+/* Timeline */
+.timeline{
+    border-left:4px solid #60a5fa;
+    padding-left:25px;
+}
+
+.timeline-item{
+    margin-bottom:30px;
+}
+
+/* Progress */
+.progress{
+    background:#334155;
+    border-radius:20px;
+    margin:10px 0 25px;
+    overflow:hidden;
+}
+
+.progress-bar{
+    background:#3b82f6;
+    padding:10px;
+    border-radius:20px;
+}
+
+/* Buttons */
+.controls{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+    margin-top:15px;
+}
+
+button{
+    border:0;
+    padding:12px 25px;
+    border-radius:8px;
+    background:#2563eb;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+
+#slideNumber{
+    color:#cbd5e1;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    color:#64748b;
+    margin-top:10px;
+}
+
+/* Mobile */
+@media(max-width:700px){
+
+    body{
+        overflow:auto;
+    }
+
+    header{
+        padding:0 15px;
+    }
+
+    header span{
+        display:none;
+    }
+
+    .presentation{
+        width:95%;
+    }
+
+    .slide{
+        height:calc(100vh - 150px);
+        padding:30px;
+    }
+
+    .slide h2{
+        font-size:30px;
+    }
+
+    .grid{
+        grid-template-columns:1fr;
+    }
+
+    .cover h2{
+        font-size:36px;
+    }
+
+    .cover p{
+        font-size:18px;
+    }
+}
+</style>
+</head>
+
+
+<body>
+
+<header>
+    <h1>Abhinandan Rai</h1>
+    <span>Personal Profile Presentation</span>
+</header>
+
+
+<div class="presentation">
+
+
+<!-- 1 -->
+<section class="slide active">
+<div class="cover">
+    <div class="avatar">👨‍💻</div>
+    <h2>Abhinandan Rai</h2>
+    <p>Computer Science Student</p>
+    <p>Aspiring Software Developer</p>
+</div>
+</section>
+
+
+<!-- 2 -->
+<section class="slide">
+<h2>About Me</h2>
+<p>
+Hello! My name is Abhinandan Rai. I am a Computer Science student
+interested in programming, software development and modern technology.
+</p>
+<br>
+<p>
+I am continuously improving my technical and problem-solving skills
+to prepare for internships, campus placements and hackathons.
+</p>
+</section>
+
+
+<!-- 3 -->
+<section class="slide">
+<h2>Career Objective</h2>
+<p>
+My goal is to become a skilled software developer and work on
+real-world technology projects.
+</p>
+<br>
+<p>
+I want to develop strong programming fundamentals and gain practical
+industry experience through internships and campus opportunities.
+</p>
+</section>
+
+
+<!-- 4 -->
+<section class="slide">
+<h2>Personal Profile</h2>
+<div class="grid">
+
+<div class="card">
+<h3>👤 Name</h3>
+<p>Abhinandan Rai</p>
+</div>
+
+<div class="card">
+<h3>🎓 Field</h3>
+<p>Computer Science</p>
+</div>
+
+<div class="card">
+<h3>💻 Career Interest</h3>
+<p>Software Development</p>
+</div>
+
+<div class="card">
+<h3>🚀 Focus</h3>
+<p>Programming & Technology</p>
+</div>
+
+</div>
+</section>
+
+
+<!-- 5 -->
+<section class="slide">
+<h2>Education</h2>
+
+<div class="timeline">
+
+<div class="timeline-item">
+<h3>10th Standard</h3>
+<p>Percentage: 80%</p>
+</div>
+
+<div class="timeline-item">
+<h3>12th Standard</h3>
+<p>Percentage: 75%</p>
+</div>
+
+<div class="timeline-item">
+<h3>Graduation</h3>
+<p>Computer Science</p>
+</div>
+
+</div>
+</section>
+
+
+<!-- 6 -->
+<section class="slide">
+<h2>10th Standard</h2>
+<div class="card">
+<h3>Academic Performance</h3>
+<p>
+Percentage: <strong>80%</strong>
+</p>
+<br>
+<p>
+This academic stage helped build my foundation in mathematics,
+science and logical thinking.
+</p>
+</div>
+</section>
+
+
+<!-- 7 -->
+<section class="slide">
+<h2>12th Standard</h2>
+<div class="card">
+<h3>Academic Performance</h3>
+<p>
+Percentage: <strong>75%</strong>
+</p>
+<br>
+<p>
+The higher-secondary stage strengthened my interest in technology
+and computer science.
+</p>
+</div>
+</section>
+
+
+<!-- 8 -->
+<section class="slide">
+<h2>Graduation</h2>
+<div class="card">
+<h3>Computer Science</h3>
+<p>
+Current program: Computer Science
+</p>
+<br>
+<p>
+1st Year SGPA: <strong>7.0</strong>
+</p>
+<br>
+<p>
+Current focus: Programming, databases, web development and
+problem solving.
+</p>
+</div>
+</section>
+
+
+<!-- 9 -->
+<section class="slide">
+<h2>Academic Achievements</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>📘 10th</h3>
+<p>80%</p>
+</div>
+
+<div class="card">
+<h3>📗 12th</h3>
+<p>75%</p>
+</div>
+
+<div class="card">
+<h3>🎓 Graduation</h3>
+<p>1st Year SGPA: 7.0</p>
+</div>
+
+<div class="card">
+<h3>📈 Current Goal</h3>
+<p>Improve academic performance</p>
+</div>
+
+</div>
+</section>
+
+
+<!-- 10 -->
+<section class="slide">
+<h2>Technical Skills</h2>
+
+<div class="skills">
+
+<span class="skill">Python</span>
+<span class="skill">C</span>
+<span class="skill">C++</span>
+<span class="skill">HTML</span>
+<span class="skill">CSS</span>
+<span class="skill">JavaScript</span>
+<span class="skill">SQL</span>
+<span class="skill">Git</span>
+<span class="skill">GitHub</span>
+<span class="skill">VS Code</span>
+
+</div>
+</section>
+
+
+<!-- 11 -->
+<section class="slide">
+<h2>Programming Skills</h2>
+
+<div class="card">
+<h3>Python</h3>
+<p>
+Learning Python fundamentals, operators, conditions, loops,
+functions and problem solving.
+</p>
+</div>
+
+<br>
+
+<div class="card">
+<h3>C / C++</h3>
+<p>
+Understanding programming fundamentals and logical problem solving.
+</p>
+</div>
+
+</section>
+
+
+<!-- 12 -->
+<section class="slide">
+<h2>Web Development</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>HTML</h3>
+<p>Creating website structure and webpages.</p>
+</div>
+
+<div class="card">
+<h3>CSS</h3>
+<p>Designing responsive and attractive interfaces.</p>
+</div>
+
+<div class="card">
+<h3>JavaScript</h3>
+<p>Adding interaction and dynamic functionality.</p>
+</div>
+
+<div class="card">
+<h3>Flask</h3>
+<p>Exploring Python-based web development.</p>
+</div>
+
+</div>
+</section>
+
+
+<!-- 13 -->
+<section class="slide">
+<h2>Database Skills</h2>
+
+<p>
+I am learning how databases are used to store, retrieve and manage
+application data.
+</p>
+
+<br>
+
+<div class="skills">
+<span class="skill">SQL</span>
+<span class="skill">DBMS</span>
+<span class="skill">Tables</span>
+<span class="skill">Queries</span>
+<span class="skill">CRUD</span>
+</div>
+
+</section>
+
+
+<!-- 14 -->
+<section class="slide">
+<h2>Tools & Software</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>VS Code</h3>
+<p>Primary code editor for programming practice.</p>
+</div>
+
+<div class="card">
+<h3>GitHub</h3>
+<p>Learning code management and project sharing.</p>
+</div>
+
+<div class="card">
+<h3>Terminal</h3>
+<p>Using command-line tools to run programs.</p>
+</div>
+
+<div class="card">
+<h3>Git</h3>
+<p>Learning version control.</p>
+</div>
+
+</div>
+</section>
+
+
+<!-- 15 -->
+<section class="slide">
+<h2>Python Learning Journey</h2>
+
+<div class="progress">
+<div class="progress-bar" style="width:75%">
+Python Fundamentals
+</div>
+</div>
+
+<div class="progress">
+<div class="progress-bar" style="width:55%">
+Problem Solving
+</div>
+</div>
+
+<div class="progress">
+<div class="progress-bar" style="width:45%">
+Advanced Python
+</div>
+</div>
+
+<div class="progress">
+<div class="progress-bar" style="width:35%">
+Projects
+</div>
+</div>
+
+</section>
+
+
+<!-- 16 -->
+<section class="slide">
+<h2>Projects Overview</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>🌐 Blog Website</h3>
+<p>Web development project.</p>
+</div>
+
+<div class="card">
+<h3>🐍 Python Projects</h3>
+<p>Programming practice projects.</p>
+</div>
+
+<div class="card">
+<h3>🤖 AI Project</h3>
+<p>Exploring Python and AI.</p>
+</div>
+
+<div class="card">
+<h3>🏆 Hackathon</h3>
+<p>Competitive programming preparation.</p>
+</div>
+
+</div>
+</section>
+
+
+<!-- 17 -->
+<section class="slide">
+<h2>Project 1 – Blog Website</h2>
+
+<p>
+A blog website can provide users with a platform to create,
+read and manage articles.
+</p>
+
+<br>
+
+<div class="skills">
+<span class="skill">HTML</span>
+<span class="skill">CSS</span>
+<span class="skill">JavaScript</span>
+<span class="skill">Python</span>
+<span class="skill">Flask</span>
+</div>
+
+</section>
+
+
+<!-- 18 -->
+<section class="slide">
+<h2>Project 2 – Python Projects</h2>
+
+<p>
+Python is being used to practice programming logic and develop
+small applications.
+</p>
+
+<br>
+
+<div class="grid">
+
+<div class="card">
+<h3>Programming Problems</h3>
+<p>Practice with operators, conditions and loops.</p>
+</div>
+
+<div class="card">
+<h3>Mini Applications</h3>
+<p>Building small Python applications.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- 19 -->
+<section class="slide">
+<h2>Project 3 – AI Exploration</h2>
+
+<p>
+Artificial intelligence is one of my areas of interest.
+I am exploring how Python can be used to build intelligent
+applications.
+</p>
+
+<br>
+
+<div class="skills">
+<span class="skill">Python</span>
+<span class="skill">AI</span>
+<span class="skill">Automation</span>
+<span class="skill">Problem Solving</span>
+</div>
+
+</section>
+
+
+<!-- 20 -->
+<section class="slide">
+<h2>Hackathon Preparation</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>🧠 MCQs</h3>
+<p>Technical and logical aptitude practice.</p>
+</div>
+
+<div class="card">
+<h3>💻 Coding</h3>
+<p>Programming problem solving.</p>
+</div>
+
+<div class="card">
+<h3>📊 Case Study</h3>
+<p>Analytical thinking and presentation.</p>
+</div>
+
+<div class="card">
+<h3>⏱️ Time Management</h3>
+<p>Practicing under time limits.</p>
+</div>
+
+</div>
+</section>
+
+
+<!-- 21 -->
+<section class="slide">
+<h2>Certifications</h2>
+
+<div class="card">
+<h3>Learning & Certification Goals</h3>
+
+<p>
+• Python certification<br>
+• SQL / Database certification<br>
+• Web development certification<br>
+• Git & GitHub certification<br>
+• Cloud fundamentals
+</p>
+
+</div>
+
+</section>
+
+
+<!-- 22 -->
+<section class="slide">
+<h2>My Strengths</h2>
+
+<div class="skills">
+
+<span class="skill">Problem Solving</span>
+<span class="skill">Learning Ability</span>
+<span class="skill">Consistency</span>
+<span class="skill">Curiosity</span>
+<span class="skill">Teamwork</span>
+<span class="skill">Adaptability</span>
+
+</div>
+
+</section>
+
+
+<!-- 23 -->
+<section class="slide">
+<h2>Soft Skills</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Communication</h3>
+<p>Improving professional communication.</p>
+</div>
+
+<div class="card">
+<h3>Teamwork</h3>
+<p>Working effectively with team members.</p>
+</div>
+
+<div class="card">
+<h3>Leadership</h3>
+<p>Taking responsibility for tasks.</p>
+</div>
+
+<div class="card">
+<h3>Time Management</h3>
+<p>Managing studies and projects.</p>
+</div>
+
+</div>
+</section>
+
+
+<!-- 24 -->
+<section class="slide">
+<h2>Career Interests</h2>
+
+<div class="skills">
+
+<span class="skill">Software Development</span>
+<span class="skill">Web Development</span>
+<span class="skill">Python Development</span>
+<span class="skill">AI / ML</span>
+<span class="skill">Data</span>
+<span class="skill">Cloud</span>
+
+</div>
+
+</section>
+
+
+<!-- 25 -->
+<section class="slide">
+<h2>Internship Goals</h2>
+
+<p>
+My primary internship goal is to gain practical experience
+working on real-world software projects.
+</p>
+
+<br>
+
+<div class="card">
+<h3>What I Want to Learn</h3>
+<p>
+• Professional development workflow<br>
+• Team collaboration<br>
+• Version control<br>
+• Real-world coding<br>
+• Software testing<br>
+• Project deployment
+</p>
+</div>
+
+</section>
+
+
+<!-- 26 -->
+<section class="slide">
+<h2>Campus Job Goals</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Target Roles</h3>
+<p>
+Software Developer<br>
+Python Developer<br>
+Web Developer<br>
+Graduate Engineer
+</p>
+</div>
+
+<div class="card">
+<h3>Preparation</h3>
+<p>
+DSA<br>
+SQL<br>
+Aptitude<br>
+Coding<br>
+Interview Skills
+</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- 27 -->
+<section class="slide">
+<h2>Future Learning Plan</h2>
+
+<div class="timeline">
+
+<div class="timeline-item">
+<h3>Step 1</h3>
+<p>Strengthen Python fundamentals.</p>
+</div>
+
+<div class="timeline-item">
+<h3>Step 2</h3>
+<p>Learn DSA and problem solving.</p>
+</div>
+
+<div class="timeline-item">
+<h3>Step 3</h3>
+<p>Build real-world projects.</p>
+</div>
+
+<div class="timeline-item">
+<h3>Step 4</h3>
+<p>Prepare for internships and placements.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- 28 -->
+<section class="slide">
+<h2>Short-Term Goals</h2>
+
+<div class="card">
+
+<p>
+🎯 Improve Python programming<br><br>
+🎯 Learn DSA<br><br>
+🎯 Build multiple projects<br><br>
+🎯 Improve communication<br><br>
+🎯 Participate in hackathons<br><br>
+🎯 Apply for internships
+</p>
+
+</div>
+
+</section>
+
+
+<!-- 29 -->
+<section class="slide">
+<h2>Long-Term Goals</h2>
+
+<div class="card">
+
+<p>
+🚀 Become a professional software developer
+</p>
+
+<br>
+
+<p>
+🚀 Work on large-scale technology projects
+</p>
+
+<br>
+
+<p>
+🚀 Develop strong expertise in software engineering
+</p>
+
+<br>
+
+<p>
+🚀 Continue learning emerging technologies
+</p>
+
+</div>
+
+</section>
+
+
+<!-- 30 -->
+<section class="slide">
+
+<div class="cover">
+
+<div class="avatar">👨‍💻</div>
+
+<h2>Thank You</h2>
+
+<p>Abhinandan Rai</p>
+
+<p>Computer Science Student</p>
+
+<br>
+
+<p>📧 abhinandanrai964@gmail.com</p>
+
+<p>🚀 Aspiring Software Developer</p>
+
+</div>
+
+</section>
+
+
+<!-- Controls -->
+
+<div class="controls">
+
+<button onclick="previousSlide()">
+⬅ Previous
+</button>
+
+<span id="slideNumber">
+1 / 30
+</span>
+
+<button onclick="nextSlide()">
+Next ➡
+</button>
+
+</div>
+
+</div>
+
+
+<footer>
+© 2026 Abhinandan Rai | 30 Page Profile Presentation
+</footer>
+
+
+<script>
+
+let currentSlide = 0;
+
+const slides = document.querySelectorAll(".slide");
+
+const slideNumber =
+document.getElementById("slideNumber");
+
+
+function showSlide(index){
+
+    slides.forEach(function(slide){
+        slide.classList.remove("active");
+    });
+
+    slides[index].classList.add("active");
+
+    slideNumber.innerText =
+        (index + 1) + " / " + slides.length;
+}
+
+
+function nextSlide(){
+
+    currentSlide++;
+
+    if(currentSlide >= slides.length){
+        currentSlide = 0;
+    }
+
+    showSlide(currentSlide);
+}
+
+
+function previousSlide(){
+
+    currentSlide--;
+
+    if(currentSlide < 0){
+        currentSlide = slides.length - 1;
+    }
+
+    showSlide(currentSlide);
+}
+
+
+/* Keyboard navigation */
+
+document.addEventListener("keydown", function(event){
+
+    if(event.key === "ArrowRight"){
+        nextSlide();
+    }
+
+    if(event.key === "ArrowLeft"){
+        previousSlide();
+    }
+
+});
+
+
+/* Touch swipe support */
+
+let touchStartX = 0;
+
+document.addEventListener("touchstart", function(event){
+
+    touchStartX = event.changedTouches[0].screenX;
+
+});
+
+
+document.addEventListener("touchend", function(event){
+
+    let touchEndX =
+        event.changedTouches[0].screenX;
+
+    if(touchEndX < touchStartX - 50){
+        nextSlide();
+    }
+
+    if(touchEndX > touchStartX + 50){
+        previousSlide();
+    }
+
+});
+
+</script>
+
+</body>
+</html>
